@@ -7,9 +7,9 @@ Git Shell is a command line program. It allows you to interface with Git for ver
 # ZenHub
 ![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_1/ZenHub.png)
 ZenHub is browser extension for GitHub.I added it to my chrome browser.
-# Creatly
+# Creately
 ![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_1/Creatly.png)
-Creatly is a online diagramming tool, which is used to draw UML diagrams, flowchart etc.
+Creately is a online diagramming tool, which is used to draw UML diagrams, flowchart etc.
 # Web Storm
 ![]( https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_1/WebStorm.png)
 Web Storm is an IDE for web and JavaScript development.

@@ -36,6 +36,7 @@ Exceptions are handled if city or state is given incorrectly.
 Finally web page has been created to display weather conditions of a city with the help of Angular http call. In this project, I have learnt few AngularJS concepts and how to use them.
 # References
 Learnt AngularJS from https://www.w3schools.com/angular
+API Reference - http://api.wunderground.com/api/4bbbc25f4f5946dd/hourly/q/state%20code/cityname.json
 
 
  

@@ -32,5 +32,10 @@ Validation is implemented to alert user if State or city textbox is left blank.
 ## Error Handling
 Exceptions are handled if city or state is given incorrectly.
 ![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_2/Document/ErrorHandling.PNG)
+# Conclusion
+Finally web page has been created to display weather conditions of a city with the help of Angular http call. In this project, I have learnt few AngularJS concepts and how to use them.
+# References
+Learnt AngularJS from https://www.w3schools.com/angular
+
 
  

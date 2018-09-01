@@ -25,7 +25,7 @@ Angular Http call is implemented which will send request to the server and gets 
 Validation is implemented to alert user if State or city textbox is left blank.
 ![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_2/Document/Validation_code.PNG)
 ![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_2/Document/JavaScript_Validation.PNG)
-##Error Handling
+## Error Handling
 Exceptions are handled if city or state is given incorrectly.
 ![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_2/Document/ErrorHandling.PNG)
 

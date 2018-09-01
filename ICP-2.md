@@ -10,7 +10,7 @@ Example :
 State code - MO
 City - Kansas city
 # Output
-Output should have temperature and weather condition of a particular city for next 5 hours.
+Output has temperature and weather condition of a particular city for next 5 hours.
 ![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/1c980ea5ec2cef0f0cc543a46ef79b13cc679047/Documents/ICP_2/Document/WebPage_Screenshot.PNG)
 # Code Explanation
 ## UI

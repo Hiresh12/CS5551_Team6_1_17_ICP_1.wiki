@@ -20,7 +20,7 @@ HTML table element is used to show the output.
 ![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_2/Document/UI_Code.PNG)  
 ![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_2/Document/InitialPage.PNG)
 ## API Call
-Angular Http call is implemented which will send request to the server and gets a response from the server.
+Angular Http call is implemented which will send request to the server and gets a response from the server. AngularJS ng-model is used to bind the input values to the variables and will be send along with request URL.
 ![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_2/Document/AngularJS_APICall.PNG) 
 ## Output
 Used Angular ng-repeat directive to display output data in table.

@@ -18,9 +18,13 @@ UI code has been developed using HTML and Bootstrap framework.
 HTML text elements are used to get inputs and aligned in table structure.
 HTML table element is used to show the output.
 ![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_2/Document/UI_Code.PNG)  
+![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_2/Document/InitialPage.PNG)
 ## API Call
 Angular Http call is implemented which will send request to the server and gets a response from the server.
-![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_2/Document/AngularJS_APICall.PNG)  
+![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_2/Document/AngularJS_APICall.PNG) 
+## Output
+Used Angular ng-repeat directive to display output data in table.
+![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_2/Document/WebPage_Screenshot.PNG) 
 ## UI Validation
 Validation is implemented to alert user if State or city textbox is left blank.
 ![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_2/Document/Validation_code.PNG)

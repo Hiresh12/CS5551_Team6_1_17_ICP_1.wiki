@@ -6,7 +6,6 @@
 1.Need to get Nutritionix and IBM Watson text to speech API’s key by creating account in https://developer.nutritionix.com/ and https://console.bluemix.net/docs/services/text-to-speech/getting-started.html<br>
 2.To create a web page that should have text fields to get recipe name as input and pass that input through Nutritionix api' and get Calorie and serving weight as response and display it in the web page and to play the audio response from IBM Watson text to speech API.
 
-API Syntax : 
 Nutritionix : https://api.nutritionix.com/v1_1/search/“Your search term”?results=0:1&fields=*&appId=”Your app ID”&appKey=”Your API key”
 
 IBM Watson text to speech : https://stream.watsonplatform.net/text-to-speech/api/v1/synthesize?username=f61d1286-72ec-4d67-a0a2-16969a62acac&password=4AmGC8jSSy5G&text=”Your search term”

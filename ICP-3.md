@@ -29,6 +29,9 @@ Validation is implemented to alert user if textbox is left blank. I sent the err
 # Conclusion
 Finally web page has been created to display calorie and serving weight of a recipe through Nutritionix and used Watson Text to speech API to speak out the searched keyword.
 
+## Video Link 
+https://youtu.be/Wa3RWnglsoM
+
 
 
  

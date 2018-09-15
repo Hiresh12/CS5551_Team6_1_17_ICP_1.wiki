@@ -25,10 +25,10 @@ Intent class and start activity method is used to redirect from login to transla
 Spinner class is used to display options of language to which the text has to be translated and input is to provided.<br>
 ![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_4/Document/Dropdown_UI_Code.PNG)
 
-Below code represents how to bind values to the Spinner
+Below code represents how to bind values to the Spinner<br>
 ![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_4/Document/DropDown_Binding_Code.PNG)
 
-Language Class is created. It has two variables Language name and code. Value binded to the spinner is of type Language.
+Language Class is created. It has two variables Language name and code. Value binded to the spinner is of type Language.<br>
 ![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_4/Document/Language_Class.PNG)
 
 Once user click convert button. Translate method will be called. In that i have read the i/p and o/p languages from spinner , text and sends it to the API and displays the translated text to user.<br>

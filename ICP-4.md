@@ -38,6 +38,15 @@ API URL : "https://translate.yandex.net/api/v1.5/tr.json/translate?" +
                 "c0b0a88bea31ba51f72504cc0cc42cf891ed90d2&text=" + sourceText +"&" +
                 "lang="+fromLang+"-"+toLang+"&[format=plain]&[options=1]&[callback=set]"
 
+# Output
+![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_4/Document/appUI_Output.PNG)
+
+Button is created in translat_Activity for logout function.
+![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_4/Document/Logout_Button.PNG)
+
+Once the logout button is clicked it will trigger logout method.
+Intent class and start activity method is used to redirect from translate to login page.
+![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_4/Document/Logout_Code.PNG)
 
 
 # Conclusion

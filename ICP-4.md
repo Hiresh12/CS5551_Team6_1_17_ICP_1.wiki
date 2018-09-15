@@ -11,7 +11,7 @@
 # Code Explanation
 ## UI
 Code has been developed in Android Studio.
-Edit text is used get username and password from the user.
+Edit text is used get username and password from the user.<br>
 ![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_4/Document/login_Input_Code.PNG)
 ![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_4/Document/phn_LoginPage.PNG)
 

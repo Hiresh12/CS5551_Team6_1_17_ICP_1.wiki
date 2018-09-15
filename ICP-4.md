@@ -13,8 +13,31 @@
 Code has been developed in Android Studio.
 Edit text is used get username and password from the user.
 ![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_4/Document/login_Input_Code.PNG)
-Below code represent how to validate user's username and password.
+![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_4/Document/phn_LoginPage.PNG)
+
+Below code represent how to validate user's username and password as 'Hiresh'.
 ![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_4/Document/Login_Password_Change_Code.PNG)
+![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_4/Document/Loginwithusername.PNG)
+
+Intent class and start activity method is used to redirect from login to translate page.
+![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_4/Document/Redirect_To_TranslatePage_Code.PNG)
+
+Spinner class is used to display options of language to which the text has to be translated and input is to provided.
+![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_4/Document/Dropdown_UI_Code.PNG)
+
+Below code represents how to bind languages to the Spinner
+![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_4/Document/DropDown_Binding_Code.PNG)
+
+Language Class is created. It has two variables Language name and code. Value binded to the spinner is of type Language.
+![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_4/Document/Language_Class.PNG)
+
+Once user click convert button. Translate method will be called. In that i have read the i/p and o/p languages from spinner , text and sends it to the API and displays the translated text to user.
+![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_4/Document/ReadingDropDownValue_Code.PNG)
+API URL : "https://translate.yandex.net/api/v1.5/tr.json/translate?" +
+                "key=trnsl.1.1.20151023T145251Z.bf1ca7097253ff7e." +
+                "c0b0a88bea31ba51f72504cc0cc42cf891ed90d2&text=" + sourceText +"&" +
+                "lang="+fromLang+"-"+toLang+"&[format=plain]&[options=1]&[callback=set]"
+
 
 
 # Conclusion

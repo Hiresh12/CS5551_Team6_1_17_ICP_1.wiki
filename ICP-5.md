@@ -16,7 +16,7 @@ Copy the key and add it to your project,<br>
 `<meta-data
             android:name="com.google.android.geo.API_KEY"
             android:value="@string/google_maps_key" />`
-<br>
+
 # Code Explanation
 ## UI
 Code has been developed in Android Studio.

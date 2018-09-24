@@ -36,7 +36,7 @@ Copied the key and added it to my project,<br>
         Intent redirect = new Intent(MainActivity.this, MyMapsActivity.class);
         startActivity(redirect);
     }`<br>
-* In Map Activity Fragment is used to display the google map to the user.<br>
+* In Map Activity, Fragment is used to display the google map to the user.<br>
 For Google map, we need to add "android:name="com.google.android.gms.maps.SupportMapFragment"" in Frangments tag.
 `<fragment xmlns:android="http://schemas.android.com/apk/res/android"
     xmlns:map="http://schemas.android.com/apk/res-auto"
@@ -125,7 +125,7 @@ getFromLocation method of GeoCoder class is used to get the address that belongs
         if(!snippet.equals("") && snippet!=null){
             tvSnippet.setText(snippet);
         }
-    }`<br>
+    }`
 
 # Output
 ![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_5/Documents/APP_Screenshot.PNG)

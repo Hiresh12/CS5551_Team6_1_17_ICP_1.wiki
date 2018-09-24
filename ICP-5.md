@@ -12,10 +12,14 @@ Goto the following URL [https://developers.google.com/maps/documentation/android
 * Select/Create a project to generate the API Key and add billing details.
 Google will generate a API Key (Refer below image)
 ![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_5/Documents/API_Key2.PNG)
-Copy the key and add it to your project,
+Copy the key and add it to your project,<br>
 `<meta-data
             android:name="com.google.android.geo.API_KEY"
             android:value="@string/google_maps_key" />`
+<br>
+`<string name="google_maps_key" templateMergeStrategy="preserve" translatable="false">
+        AIzaSyCzqU-LhxgAnfqTiLEQLDQ7-9RTaVKozb8
+    </string>`
 
 # Code Explanation
 ## UI

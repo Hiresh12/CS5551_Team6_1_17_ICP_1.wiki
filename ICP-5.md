@@ -17,9 +17,9 @@ Copy the key and add it to your project,<br>
             android:name="com.google.android.geo.API_KEY"
             android:value="@string/google_maps_key" />`
 <br>
-`<string name="google_maps_key" templateMergeStrategy="preserve" translatable="false">
+`'<string name="google_maps_key" templateMergeStrategy="preserve" translatable="false">
         AIzaSyCzqU-LhxgAnfqTiLEQLDQ7-9RTaVKozb8
-    </string>`
+    </string>'`
 # Code Explanation
 ## UI
 Code has been developed in Android Studio.

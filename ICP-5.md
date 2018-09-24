@@ -20,7 +20,6 @@ Copy the key and add it to your project,<br>
 `<string name="google_maps_key" templateMergeStrategy="preserve" translatable="false">
         AIzaSyCzqU-LhxgAnfqTiLEQLDQ7-9RTaVKozb8
     </string>`
-
 # Code Explanation
 ## UI
 Code has been developed in Android Studio.

@@ -19,47 +19,121 @@ Copy the key and add it to your project,<br>
 
 # Code Explanation
 ## UI
-Code has been developed in Android Studio.
-Edit text is used get username and password from the user.<br>
-![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_4/Document/login_Input_Code.PNG)
-![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_4/Document/phn_LoginPage.PNG)
+![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_5/Documents/APP_Homepage.PNG)<br>
+`<Button
+        android:id="@+id/main_btn_record"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:onClick="onLocationClick"
+        android:text="Display Location"
+        android:layout_marginTop="54dp"
+        android:layout_below="@+id/main_btn_photo"
+        android:layout_centerHorizontal="true"></Button>`<br>
+* Button (Display Location) is placed in the Homepage to show the location to the user. BottonOnClickEvent (onLocationClick) is assigned to that button.
+* Once the button is clicked, below code will redirect the app from main activity to map activity.<br>
+`    public void onLocationClick(View v) {
+        //This code redirects to the photo activity.
+        Intent redirect = new Intent(MainActivity.this, MyMapsActivity.class);
+        startActivity(redirect);
+    }`<br>
+* In Map Activity Fragment is used to display the google map to the user.<br>
+For Google map, we need to add "android:name="com.google.android.gms.maps.SupportMapFragment"" in Frangments tag.
+`<fragment xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:map="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/map"
+    android:name="com.google.android.gms.maps.SupportMapFragment"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    tools:context="com.example.rohithkumar.cameramapsapplication.MyMapsActivity"
+    />`
+* After the app redirected to map activity, we need to check for Device location access , if we don't have access, request user to give permission to access device location. Refer below code,<br>
+`if (checkSelfPermission(android.Manifest.permission.ACCESS_FINE_LOCATION) != PackageManager.PERMISSION_GRANTED) {
+            requestPermissions(new String[]{android.Manifest.permission.ACCESS_FINE_LOCATION}, 1);
+        }`<br>
+* getMapAsync method is used to intialize the google map, this method will wait till the map is properly initialized and provides the Map instance via a callback.<br>
+`SupportMapFragment mapFragment = (SupportMapFragment) getSupportFragmentManager()
+                .findFragmentById(R.id.map);
+        mapFragment.getMapAsync(this);`<br>
+* onMapReady event will be triggered once the map is initialized properly. In this we need to use location service to get the device's current location.<br>
+`public void onMapReady(GoogleMap googleMap) {
+        mMap=googleMap;})`<br>
+* LocationManager class is used to get the device's location. LocationManager has getLastKnownLocation method which will return Location object.<br>
+getLatitude() and getLongitude() of Location class are used to get the coordinates.
+`locationManager = (LocationManager) getSystemService(Context.LOCATION_SERVICE);
+            Criteria crit = new Criteria();
+            crit.setAccuracy(Criteria.ACCURACY_FINE);
+            Location lc=locationManager.getLastKnownLocation(locationManager.getBestProvider(crit,true));
+            latitude=lc.getLatitude();
+            longitude=lc.getLongitude();
+            LatLng sydney = new LatLng(latitude, longitude);`
+* **Reverse geocoding** is the process of converting coordinated in to human readable address.
+getFromLocation method of GeoCoder class is used to get the address that belongs to the above resulted coordinates.<br>
+`Geocoder geocoder = new Geocoder(getApplicationContext(), Locale.getDefault());
+            String _Location="";
+            try {
+                List<Address> listAddresses = geocoder.getFromLocation(latitude, longitude, 1);
+                if(null!=listAddresses&&listAddresses.size()>0){
+                    _Location = listAddresses.get(0).getAddressLine(0);
+                }
+            }`<br>
+* addMarker() method is used to add marker and title to the map.<br>
+`mMap.addMarker(new MarkerOptions().position(sydney)
+                    .title(_Location.substring(0,_Location.indexOf(',')))
+                    .snippet("Latitude :"+Double.toString(latitude)+"\n Longitude :"+Double.toString(longitude)));
+            mMap.setInfoWindowAdapter(new CustominfoWindow(MyMapsActivity.this));
+            mMap.moveCamera(CameraUpdateFactory.newLatLngZoom(sydney,15));`<br>
+* Custom Layout is used to display the title of the marker.<br>
+` <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical">
 
-Below code represent how to validate user's username and password as 'Hiresh'.
-![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_4/Document/Login_Password_Change_Code.PNG)
-![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_4/Document/Loginwithusername.PNG)
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:id="@+id/title"
+            android:layout_gravity="center_horizontal"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:textColor="#000"
+            android:textSize="14sp"
+            android:textStyle="bold"/>
 
-Intent class and start activity method is used to redirect from login to translate page.
-![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_4/Document/Redirect_To_TranslatePage_Code.PNG)
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:ellipsize="end"
+            android:maxLines="10"
+            android:textSize="14sp"
+            android:textColor="#000"
+            android:id="@+id/snippet"/>
+    </LinearLayout>` <br>
 
-Spinner class is used to display options of language to which the text has to be translated and input is to provided.<br>
-![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_4/Document/Dropdown_UI_Code.PNG)
+`private void rendowWindowText(Marker marker, View view){
 
-Below code represents how to bind values to the Spinner<br>
-![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_4/Document/DropDown_Binding_Code.PNG)
+        String title = marker.getTitle();
+        TextView tvTitle = (TextView) view.findViewById(R.id.title);
 
-Language Class is created. It has two variables Language name and code. Value binded to the spinner is of type Language.<br>
-![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_4/Document/Language_Class.PNG)
+        if(!title.equals("")){
+            tvTitle.setText(title);
+        }
 
-Once user click convert button. Translate method will be called. In that i have read the i/p and o/p languages from spinner , text and sends it to the API and displays the translated text to user.<br>
-![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_4/Document/ReadingDropDownValue_Code.PNG)
-API URL : "https://translate.yandex.net/api/v1.5/tr.json/translate?" +
-                "key=trnsl.1.1.20151023T145251Z.bf1ca7097253ff7e." +
-                "c0b0a88bea31ba51f72504cc0cc42cf891ed90d2&text=" + sourceText +"&" +
-                "lang="+fromLang+"-"+toLang+"&[format=plain]&[options=1]&[callback=set]"
+        String snippet = marker.getSnippet();
+        TextView tvSnippet = (TextView) view.findViewById(R.id.snippet);
+
+        if(!snippet.equals("") && snippet!=null){
+            tvSnippet.setText(snippet);
+        }
+    }`<br>
 
 # Output
-![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_4/Document/appUI_Output.PNG)
-
-Button is created in translate_Activity for logout function.
-![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_4/Document/Logout_Button.PNG)
-
-Once the logout button is clicked it will trigger logout method.
-Intent class and start activity method is used to redirect from translate to login page.
-![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_4/Document/Logout_Code.PNG)
-
+![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_5/Documents/APP_Screenshot.PNG)
 
 # Conclusion
 Finally Android app has been developed to display user's current location in google map.
 
+## GitHub Link
+[https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/tree/master/Documents/ICP_5](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/tree/master/Documents/ICP_5)
 ## Video Link 
-https://youtu.be/KX13Q4YvyjU
+[https://youtu.be/KX13Q4YvyjU](https://youtu.be/KX13Q4YvyjU)

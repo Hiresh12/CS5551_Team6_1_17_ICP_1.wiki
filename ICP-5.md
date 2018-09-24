@@ -137,3 +137,6 @@ Finally Android app has been developed to display user's current location in goo
 [https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/tree/master/Documents/ICP_5](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/tree/master/Documents/ICP_5)
 ## Video Link 
 [https://youtu.be/KX13Q4YvyjU](https://youtu.be/KX13Q4YvyjU)
+## References
+https://developer.android.com/reference/android/location/Geocoder<br>
+https://developer.android.com/reference/android/location/LocationManager

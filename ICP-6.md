@@ -22,6 +22,7 @@
 ![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_6/Documents/Register_Alert_img.PNG)
 
 Youtube Link : 
-https://youtu.be/ziazjJcNDV4
+https://youtu.be/ziazjJcNDV4 
+<br>
 Reference Link :
 https://ionicframework.com/docs/v1/api/

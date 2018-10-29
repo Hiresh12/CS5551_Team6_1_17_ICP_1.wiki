@@ -6,16 +6,13 @@
 1. To create an Noje JS application which will have a web service that should be called from server side and deploy that aplication in to heroku.
 # Code and UI Screenshot
 ## Code and UI
-![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_9/documents/1.PNG)
-![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_9/documents/2.PNG)
-![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_9/documents/3.PNG)
-![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_9/documents/4.PNG)
-![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_9/documents/5.PNG)
-![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_9/documents/6.PNG)
-![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_9/documents/7.PNG)
-![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_9/documents/8.PNG)
-![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_9/documents/9.PNG)
-![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_9/documents/10.PNG)
+![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_10/Document/ClientPage.PNG)
+![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_10/Document/client_Server_Call.PNG)
+![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_10/Document/ServerSideAPICall.PNG)
+![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_10/Document/deployToHeroku.PNG)
+![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_10/Document/afterDeploy.PNG)
+![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_10/Document/homepage.PNG)
+![](https://github.com/Hiresh12/CS5551_Team6_1_17_ICP_1/blob/master/Documents/ICP_10/Document/output.PNG)
 <br>
 Youtube Link : 
 https://youtu.be/WK61EjoyJ3g
